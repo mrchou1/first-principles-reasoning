@@ -85,7 +85,6 @@ The `resources/` directory contains the same content as SKILL.md for convenient 
 ## Author
 
 - **Name:** Mr.Chou
-- **Email:** 3965537@qq.com
 - **GitHub:** [mrchou1/first-principles-reasoning](https://github.com/mrchou1/first-principles-reasoning)
 
 ## License
