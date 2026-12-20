@@ -83,7 +83,6 @@ first-principles-reasoning/
 ## 作者
 
 - **名称：** Mr.Chou
-- **邮箱：** 3965537@qq.com
 - **GitHub：** [mrchou1/first-principles-reasoning](https://github.com/mrchou1/first-principles-reasoning)
 
 ## 许可证
